@@ -1,4 +1,3 @@
-
 ---
 title: Truss Analysis Project
 description: Structural analysis of a truss system.
